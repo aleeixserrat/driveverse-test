@@ -1,0 +1,21 @@
+# SwiftPM
+.build/
+.swiftpm/
+
+# Xcode
+build/
+
+# Personal build settings (see Config/Local.example.xcconfig)
+Config/Local.xcconfig
+xcuserdata/
+DerivedData/
+*.xcresult
+
+# Secrets — never commit the real Spotify client ID (see Secrets.example.plist)
+DriveVerse/Resources/Secrets.plist
+
+# macOS
+.DS_Store
+
+# Raw screen recording (kept local, not committed)
+demo-raw.mp4
